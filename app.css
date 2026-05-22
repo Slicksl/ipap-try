@@ -1,0 +1,30 @@
+header{
+    background-color: #37c9f5;
+
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;padding: 10px 10%;
+    list-style: none;
+    margin: 10px 20px;
+    padding: 10px 10%;
+    border-radius: 7px;
+;
+}
+nav ul li{
+    display: inline-block;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+    padding: 10px 10%;
+    cursor: pointer;
+}
