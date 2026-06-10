@@ -1,30 +1,120 @@
-header{
-    background-color: #37c9f5;
-
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-block: 10px;
+  background-color: #37c9f5;
 }
 
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+.width-constraint {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-inline: 16px;
 }
 
-.container{
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    padding: 20px;padding: 10px 10%;
-    list-style: none;
-    margin: 10px 20px;
-    padding: 10px 10%;
-    border-radius: 7px;
-;
+#hero-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  min-height: 80vh;
+  gap: 20px;
+  background-color: #37c9f5;
 }
-nav ul li{
-    display: inline-block;
-    flex-wrap: wrap;
-    gap: 20px;
-    list-style: none;
-    padding: 10px 10%;
-    cursor: pointer;
+
+#hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+#hero-content h1 {
+  font-size: 48px;
+}
+
+#hero-text {
+  font-size: 24px;
+  color: #00122e;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.container {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.container li a {
+  text-decoration: none;
+  color: #00122e;
+  font-size: 18px;
+}
+
+.account-btn {
+  background-color: #0d7aa7;
+  color: #00122e;
+  padding: 10px 20px;
+  border: none;
+}
+
+.sign-btn {
+  background-color: #37c9f5;
+  color: #00122e;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.why-image img {
+  width: 100%;
+  border-radius: 10px;
+  display: block;
+  border-radius: 24px;
+}
+
+.why-IPAP {
+  display: flex;
+  gap: 40px;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  color: rgb(58, 56, 56);
+  justify-content: space-between;
+  align-items: left;
+  align-items: center;
+  padding: 20px;
+  margin: 10px 20px;
+  padding: 10px 10%;
+  padding-block: 80px;
+  border-radius: 10px;
+  background-color: #f9f9fa;
+}
+
+#premium-section {
+  display: flex;
+  color: white;
+  justify-content: space-between;
+  align-items: left;
+  align-items: center;
+  padding: 20px;
+  margin: 10px 20px;
+  padding: 10px 10%;
+  border-radius: 10px;
+  background-color: #0d4ba7;
+}
+
+.premium-btn {
+  background-color: #37c9f5;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
 }
